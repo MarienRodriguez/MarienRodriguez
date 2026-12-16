@@ -4,10 +4,7 @@
 
 ###
 
-<img width="470" height="281" alt="image" src="https://api.deepai.org/job-view-file/76ad2871-7df5-41ea-a07e-efdf0fa2d15c/outputs/output.jpg" />
-<img width="350" height="281" alt="image" src="https://api.deepai.org/job-view-file/c1fe28a7-2506-41d5-903a-75bfb9378711/outputs/output.jpg" />
-
-
+<img width="470" height="281" alt="image" src="https://api.deepai.org/job-view-file/76ad2871-7df5-41ea-a07e-efdf0fa2d15c/outputs/output.jpg" /> <img width="350" height="281" alt="image" src="https://api.deepai.org/job-view-file/68d8eb1b-284c-493b-8f7a-ed538430cb77/outputs/output.jpg" />
 
 ###
 

@@ -9,11 +9,13 @@
 ###
 
 <div align="left">
-  <img width="130" height="130" alt="image" src="https://github.com/user-attachments/assets/97b42f21-dffb-4984-9f51-702304b36aec" />
-  <img width="300" height="100" alt="image" src="https://github.com/user-attachments/assets/1aa5907b-1931-4c3f-8e68-01b6b1bef777" />
-  <img width="130" height="130" alt="image" src="https://ih1.redbubble.net/image.523121268.4200/raf,360x360,075,t,fafafa:ca443f4786.u7.jpg"  />
-  <img width="130" height="130" alt="image" src="https://github.com/user-attachments/assets/50f576d1-2d07-4f07-8f6f-fbe92f70d64a" /> 
-  <img width="120" height="130" alt="image" src="https://github.com/user-attachments/assets/9324b934-85cd-412b-85fc-9974eb74bbc0" />
+  <img width="130" height="130" alt="image" src="https://api.deepai.org/job-view-file/d57f6435-4484-4c43-8b7f-39c6cf75082e/outputs/output.jpg" />   <img width="130" height="130" alt="image" src="https://api.deepai.org/job-view-file/190c5359-9724-4a80-9755-6e55ce978054/outputs/output.jpg" /> <img width="130" height="130" alt="image" src="https://api.deepai.org/job-view-file/74fcc714-ef12-49b0-ba24-39b525598594/outputs/output.jpg" /> <img width="130" height="130" alt="image" src="https://api.deepai.org/job-view-file/83b9d694-ff30-401c-b003-9fe4012ad375/outputs/output.jpg" />
+
+
+
+
+
+  <img width="130" height="130" alt="image" src="https://i.pinimg.com/1200x/0d/69/fd/0d69fd75f356f5a5871e870c3fed39f2.jpg" />
 
 
 

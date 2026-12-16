@@ -15,4 +15,4 @@
 ###
 
 
-<img width="805" height="470" alt="yoko-gurren-lagann" src="https://github.com/user-attachments/assets/51892c14-700c-4fef-b599-f321eb76e741" />
+<img width="816" height="470" alt="yoko-gurren-lagann" src="https://github.com/user-attachments/assets/51892c14-700c-4fef-b599-f321eb76e741" />

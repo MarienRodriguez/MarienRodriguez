@@ -9,7 +9,7 @@
 </div>
 
 
-<a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=MarienRodriguez&theme=youtube-dark" alt="GitHub Streak" /></a> <img width="330" height="190" alt="image" src="blob:https://deepai.org/9263d431-745f-459e-9c79-913994bec3d1" />
+<a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=MarienRodriguez&theme=youtube-dark" alt="GitHub Streak" />  <img width="320" height="194" alt="image" src="https://i.pinimg.com/1200x/30/07/68/300768d75f4ba23bc583d6734a25acee.jpg" />
 
 
 ###

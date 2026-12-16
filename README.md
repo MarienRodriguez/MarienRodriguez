@@ -4,8 +4,8 @@
 
 ###
 
-<img width="470" height="281" alt="image" src="https://github.com/user-attachments/assets/6d835f6c-4d7c-4efd-b932-0acb37ac2195" />
-<img width="350" height="281" alt="image" src="https://github.com/user-attachments/assets/e5cb5959-c047-4b7f-a4cb-00ae1fabadea" />
+<img width="470" height="281" alt="image" src="https://api.deepai.org/job-view-file/76ad2871-7df5-41ea-a07e-efdf0fa2d15c/outputs/output.jpg" />
+<img width="350" height="281" alt="image" src="https://api.deepai.org/job-view-file/c1fe28a7-2506-41d5-903a-75bfb9378711/outputs/output.jpg" />
 
 
 

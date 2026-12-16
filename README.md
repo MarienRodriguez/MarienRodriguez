@@ -1,6 +1,6 @@
-<h2 align="left">Holaa 👋</h2>
-<h2 align="left">Mi nombre es Marien jeje 🌱🍃 </h2>
-<h2 align="left">Soy estudiante del Bachiller en Tecnología e informatica✨🖥️⌨️🖱️💡🖨️📌</h2>
+<h2 align="left">Hiyaaa!(˶ᵔ ᵕ ᵔ˶) ‹𝟹</h2>
+<h2 align="left">Welcome to my above!(๑>؂•̀๑)༄˖°˚⊱🌹⊰˚</h2>
+
 
 ###
 

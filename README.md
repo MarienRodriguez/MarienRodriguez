@@ -1,4 +1,4 @@
-<h2 align="left">Hiyaaa!(˶ᵔ ᵕ ᵔ˶)‹𝟹💖❤️</h2>
+<h2 align="left">Hiyaaa!(˶ᵔ ᵕ ᵔ˶)‹𝟹💖</h2>
 <h2 align="left">Welcome to my above!(๑>؂•̀๑)༄˖°˚⊱🌹⊰˚</h2>
 
 ###
